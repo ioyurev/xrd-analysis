@@ -3,6 +3,41 @@ name: xrd-analysis
 description: Crystallographic analysis of powder X-ray diffraction data — search-match phase identification, Le Bail whole-pattern decomposition, Stage-Gate Rietveld refinement, and validation of a crystal-chemical model. Use this skill for any work with a measured diffractogram even if the user does not say XRD and asks to match this pattern, fit the lattice, check whether the sample is single-phase, explain extra peaks, or compare diffraction with thermodynamics or microscopy. Not for single-crystal structure solution or neutron data unless the user asks to treat it as a powder pattern.
 license: BSD-3-Clause
 compatibility: Requires Python 3.11+, uv, diffpy-srfit, cctbx-base, pymatgen, gemmi, spglib, scipy.
+metadata:
+  context-categories: |
+    core:
+      title: "Ядро"
+      description: "Библиотечное ядро, драйверы БД, Search-Match и GUI скилла xrd-analysis (scripts/core/)"
+      patterns:
+        - scripts/core/*.py
+    data:
+      title: "Данные"
+      description: "Внешние справочные таблицы и их лицензии (scripts/core/data/)"
+      patterns:
+        - scripts/core/data/**
+    code:
+      title: "Код"
+      description: "Тонкие CLI-точки входа скилла xrd-analysis (scripts/)"
+      patterns:
+        - scripts/*.py
+    tests:
+      title: "Тесты"
+      description: "Набор unit- и benchmark-тестов скилла xrd-analysis (tests/)"
+      patterns:
+        - tests/**
+    configs:
+      title: "Конфиги и метаданные"
+      description: "Конфигурация сборки, линтинга, лицензии и README скилла xrd-analysis"
+      patterns:
+        - pyproject.toml
+        - .pre-commit-config.yaml
+        - .gitignore
+        - .gitattributes
+        - CITATION.cff
+        - LICENSE
+        - LICENSE.ru
+        - README.md
+        - README.ru.md
 ---
 
 # XRD Crystallographic Analysis Skill
